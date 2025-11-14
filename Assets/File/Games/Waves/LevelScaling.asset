@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31d144d5ef4bf5c4f9d69b802c105c97, type: 3}
+  m_Name: LevelScaling
+  m_EditorClassIdentifier: Assembly-CSharp::LevelScalingConfig
+  stepLevels: 5
+  hpMultiplierPerStep: 1.15
+  atkMultiplierPerStep: 1.1
+  countMultiplierPerStep: 1.1
+  speedMultiplierPerStep: 0.2

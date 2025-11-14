@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57cc67e30ceb57546a7c3d97cdacba3e, type: 3}
+  m_Name: WeaponRegistry_Main
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponPrefabRegistry
+  entries:
+  - itemId: HandGun_01
+    prefab: {fileID: 3892908537547937489, guid: 05e74ff6f39b1564c8237ce7802a4172, type: 3}

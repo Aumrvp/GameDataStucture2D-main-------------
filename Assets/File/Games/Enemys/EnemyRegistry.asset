@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 854fddef3c2577a4cb3dd85bcadc9acb, type: 3}
+  m_Name: EnemyRegistry
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyRegistry
+  entries:
+  - kind: 0
+    prefab: {fileID: 2130482138101666296, guid: 7139f21828f86b74a82f444121799c95, type: 3}
+  - kind: 1
+    prefab: {fileID: 7111217099899465397, guid: 40991eb8e8a5245408955a01330a7bad, type: 3}
+  - kind: 2
+    prefab: {fileID: 3693228858683845657, guid: 1a561d1db14c10b4d96730593b1dd4e6, type: 3}

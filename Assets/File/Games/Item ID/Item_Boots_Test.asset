@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f65e729915bfb54a8e7cecad5a3853d, type: 3}
+  m_Name: Item_Boots_Test
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  itemId: boots_test
+  displayName: Boots Test
+  icon: {fileID: 0}
+  stackable: 0
+  maxStack: 99
+  modules:
+  - {fileID: 11400000, guid: 19b88bd52e12ae94a90d93c5543b28e2, type: 2}
+  - {fileID: 11400000, guid: 670f5f7c2f6132d4daae911c0646c6dd, type: 2}
+  - {fileID: 11400000, guid: 745ff0d409df6894cad6d6fe7375431f, type: 2}
